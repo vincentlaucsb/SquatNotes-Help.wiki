@@ -2,6 +2,8 @@ Since the Chrome Web Store disallows any extensions with a video download functi
 
 Fortunately, sideloading extensions is simple and easy!
 
+**Note**: These instructions apply to other Chromium-based browsers, such as Brave Browser.
+
 ## Step 1: Download
 Download the ZIP file containing the extension here: https://squatnotes-cdn.sfo3.cdn.digitaloceanspaces.com/extension/squatnotes-extension-2025.4.27.zip.
 
@@ -29,7 +31,7 @@ When you navigate the extracted contents of the ZIP file, it should look somethi
 ### Result
 ![Pasted image 20250507192104](https://github.com/user-attachments/assets/d7959c6f-0367-4fe8-87ae-569313422935)
 
-## (Optional, but recommended) Step 5: Pin the SquatNotes Brwoser Extension to your toolbar
+## (Optional, but recommended) Step 5: Pin the SquatNotes Browser Extension to your toolbar
 1. Click the button that looks like a jigsaw puzzle in the upper-right hand corner
 2. Click the pin next to "Video Notetaker by SquatNotes"
 ![Pasted image 20250507192216](https://github.com/user-attachments/assets/5257ee31-871e-4db2-8a83-ef92b4fefb63)
